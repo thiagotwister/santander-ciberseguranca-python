@@ -1,5 +1,0 @@
-Usuário: teste
-Senha: 123456
-
-Usuário: admin
-Senha: admin1234
